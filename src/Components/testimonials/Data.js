@@ -1,4 +1,4 @@
-import Image from"../../assets/MyImage.jpg";
+import Image from"../../assets/MyImage.png";
 
 
 export const Data = [

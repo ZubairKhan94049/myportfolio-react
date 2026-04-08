@@ -3,68 +3,49 @@ import React from 'react'
 const Backend = () => {
     return (
         <div className='skills_content'>
-            <h3 className="skills_title">Backend Developer</h3>
+            <div className="skills_card_header">
+                <i className='bx bx-server skills_header_icon'></i>
+                <h3 className="skills_title">Backend & Cloud</h3>
+            </div>
 
             <div className="skills_box">
                 <div className="skills_group">
                     <div className="skills_data">
-                        <i className="bx bx-badge-check"></i>
-
-                        <div>
-                            <h3 className="skill_name">Php</h3>
-                            <span className='skills_level'>⭐⭐⭐</span>
+                        <div className="skills_bar_wrapper">
+                            <h3 className="skill_name">Node.js</h3>
+                            <div className="skills_bar"><div className="skills_fill skills_fill--purple" style={{width: '85%'}}></div></div>
                         </div>
                     </div>
 
                     <div className="skills_data">
-                        <i className="bx bx-badge-check"></i>
-
-                        <div>
-                            <h3 className="skill_name">Python</h3>
-                            <span className='skills_level'>⭐⭐⭐</span>
+                        <div className="skills_bar_wrapper">
+                            <h3 className="skill_name">Firebase</h3>
+                            <div className="skills_bar"><div className="skills_fill skills_fill--purple" style={{width: '90%'}}></div></div>
                         </div>
                     </div>
 
                     <div className="skills_data">
-                        <i className="bx bx-badge-check"></i>
-
-                        <div>
-                            <h3 className="skill_name">laravel</h3>
-                            <span className='skills_level'>⭐⭐⭐</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div className="skills_group">
-                    <div className="skills_data">
-                        <i className="bx bx-badge-check"></i>
-
-                        <div>
-                            <h3 className="skill_name">ExpressJS</h3>
-                            <span className='skills_level'>⭐⭐</span>
+                        <div className="skills_bar_wrapper">
+                            <h3 className="skill_name">MongoDB</h3>
+                            <div className="skills_bar"><div className="skills_fill skills_fill--purple" style={{width: '80%'}}></div></div>
                         </div>
                     </div>
 
                     <div className="skills_data">
-                        <i className="bx bx-badge-check"></i>
-
-                        <div>
-                            <h3 className="skill_name">NodeJS</h3>
-                            <span className='skills_level'>⭐⭐⭐</span>
+                        <div className="skills_bar_wrapper">
+                            <h3 className="skill_name">AWS</h3>
+                            <div className="skills_bar"><div className="skills_fill skills_fill--purple" style={{width: '75%'}}></div></div>
                         </div>
                     </div>
 
                     <div className="skills_data">
-                        <i className="bx bx-badge-check"></i>
-
-                        <div>
+                        <div className="skills_bar_wrapper">
                             <h3 className="skill_name">MySQL</h3>
-                            <span className='skills_level'>⭐⭐⭐</span>
+                            <div className="skills_bar"><div className="skills_fill skills_fill--purple" style={{width: '85%'}}></div></div>
                         </div>
                     </div>
                 </div>
             </div>
-
         </div>
     )
 }

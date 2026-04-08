@@ -1,6 +1,6 @@
 import React from 'react';
 import "./About.css";
-import AboutImg from "../../assets/MyImage.jpg";
+import AboutImg from "../../assets/MyImage.png";
 import CV from "..//../assets/Zubair Khan Resume.pdf";
 import Info from './Info';
 
@@ -8,8 +8,6 @@ import Info from './Info';
 const About = () => {
     return (
         <section className='about section' id='about'>
-            <h2 className="section_title">About Me</h2>
-            <span className='section_subtitle'>My Introduction</span>
             <div className="about_container container grid">
                 <img src={AboutImg} alt="img" className='about_img' />
                 <div className="about_data">
